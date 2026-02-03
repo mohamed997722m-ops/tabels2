@@ -1,0 +1,8 @@
+
+{
+  "name": "مسار - Masar",
+  "description": "خطتك مسؤليتك - منظم دراسي متكامل",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
